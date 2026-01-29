@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "exclude": [
+    "node_modules",
+    "test",
+    "prisma/seed.ts",
+    "dist",
+    "**/*spec.ts"
+  ]
+}
